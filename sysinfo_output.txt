@@ -1,0 +1,12 @@
+===== System Report =====
+Date: Mon Nov 30 17:35:28 UTC 2026
+User: kirti
+Hostname: BOOK-D4HNK6MQB5
+Current folder: /home/kirti/DeveloperPortfolio/ShellScripts
+--- Disk usage ---
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.3G  955G   1% /
+--- Memory ---
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       562Mi       6.9Gi       4.1Mi       215Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
